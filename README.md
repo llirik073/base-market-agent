@@ -1,4 +1,4 @@
-# Base Market Agent
+﻿# Base Market Agent
 
 A small, original TypeScript agent for budget-capped crypto market monitoring using vAPI Network. It reads a live CoinGecko x402 quote on Base, pays for a batch of asset prices, detects market movements and stale data, then asks a vAPI Router model for a concise, grounded summary. It is a monitoring tool, **not a trading bot**. No swaps, staking, deposits or automatic top-ups are performed.
 
@@ -88,4 +88,17 @@ Do not publish wallet secrets, account passwords, recovery phrases, raw signed p
 
 Official reference: [vAPI Call SDK](https://docs.vapinetwork.ai/call/use-call/pay-with-vapi/), [vAPI SDK](https://docs.vapinetwork.ai/reference/sdk/sdk/), [Router from agents](https://docs.vapinetwork.ai/router/use-router-from-your-agents/).
 
-MIT licensed. The initial implementation was AI-assisted and is intended to be tested and reviewed by the builder before publication. No live execution, verified settlement, or deployed service is claimed until the builder actually performs and verifies the paid run.
+MIT licensed. The initial implementation was AI-assisted and is intended to be tested and reviewed by the builder before publication. The builder completed a live run on December 25, 2026.
+
+## Live execution evidence
+
+- Date: December 25, 2026
+- Provider: CoinGecko x402
+- Network: Base
+- Payment: 0.005 USDC
+- CLI receipt: succeeded
+- Assets: BTC, ETH, SOL
+- AI model: Venice Llama 3.2 3B
+- Unit tests: 6 passed
+
+[View payment transaction on BaseScan](https://basescan.org/tx/0x10fc2194b9dccb5963f628df56237b17041025a4c27dbcae73eeca6d87f2bde0)
