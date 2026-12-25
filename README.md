@@ -102,3 +102,9 @@ MIT licensed. The initial implementation was AI-assisted and is intended to be t
 - Unit tests: 6 passed
 
 [View payment transaction on BaseScan](https://basescan.org/tx/0x10fc2194b9dccb5963f628df56237b17041025a4c27dbcae73eeca6d87f2bde0)
+
+## Competition demo video
+
+[Watch or download the demo video](https://github.com/llirik073/base-market-agent/releases/tag/v0.1.0)
+
+[Matching demo transaction on BaseScan](https://basescan.org/tx/0x440a48d4d516c95b80ef2b4e8a9f8fff8c8fbffe356c0bdbbe3a50d425784407)
